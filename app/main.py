@@ -2,6 +2,7 @@ import logging
 
 from fastapi import FastAPI
 from fastapi.responses import Response
+from mangum import Mangum
 
 from app.models import InvoiceRequest
 from app.pdf_generator import generate_invoice_pdf
@@ -47,3 +48,6 @@ def generate_invoice(data: InvoiceRequest):
             "Content-Disposition": f'attachment; filename="{invoice_number}.pdf"'
         },
     )
+
+
+handler = Mangum(app)
