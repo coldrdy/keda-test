@@ -1,0 +1,13 @@
+services:
+  # lambda mode
+  lambda:
+    build: .
+    ports:
+      - "9000:8080"
+
+  # direct HTTP mode
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    entrypoint: ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
