@@ -55,3 +55,13 @@ class TestGenerateInvoiceEndpoint:
     def test_no_body_returns_422(self):
         response = client.post("/generate-invoice")
         assert response.status_code == 422
+
+
+class TestHealthEndpoint:
+    def test_health_returns_200(self):
+        response = client.get("/health")
+        assert response.status_code == 200
+
+    def test_health_returns_status(self):
+        response = client.get("/health")
+        assert response.json() == {"status": "healthy"}

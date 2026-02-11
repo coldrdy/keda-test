@@ -15,6 +15,11 @@ app = FastAPI(
 )
 
 
+@app.get("/health")
+def health_check():
+    return {"status": "healthy"}
+
+
 @app.post(
     "/generate-invoice",
     response_class=Response,
