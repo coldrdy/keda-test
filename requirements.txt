@@ -1,0 +1,11 @@
+# core
+fastapi==0.128.7
+mangum==0.21.0
+fpdf2==2.8.4
+
+# dev
+uvicorn==0.39.0
+
+# testing
+pytest==8.4.2
+httpx==0.28.1

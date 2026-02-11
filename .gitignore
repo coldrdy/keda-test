@@ -1,0 +1,28 @@
+# python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# venv
+venv/
+.venv/
+env/
+
+# ide
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# testing
+.pytest_cache/
+htmlcov/
+.coverage
+
+# os
+.DS_Store
+Thumbs.db
